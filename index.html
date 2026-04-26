@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmonium - Screen Angle Instrument</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Harmonium</h1>
+        <p class="subtitle">Tilt your screen to pump the bellows, use keyboard to play notes</p>
+
+        <div class="status-panel">
+            <div class="meter">
+                <label>Bellows (Screen Angle)</label>
+                <div class="meter-bar">
+                    <div class="meter-fill" id="bellowsMeter"></div>
+                </div>
+                <span id="angleDisplay">0°</span>
+            </div>
+
+            <div class="air-indicator">
+                <span>Air Flow:</span>
+                <div class="air-flow" id="airFlow"></div>
+            </div>
+        </div>
+
+        <button id="startBtn" class="start-btn">Click to Start</button>
+        <p class="hint" id="hint">Requires device with motion sensors (MacBook, mobile device)</p>
+
+        <div class="keyboard">
+            <div class="key white" data-note="C4">A<span>Sa</span></div>
+            <div class="key black" data-note="C#4">W</div>
+            <div class="key white" data-note="D4">S<span>Re</span></div>
+            <div class="key black" data-note="D#4">E</div>
+            <div class="key white" data-note="E4">D<span>Ga</span></div>
+            <div class="key white" data-note="F4">F<span>Ma</span></div>
+            <div class="key black" data-note="F#4">T</div>
+            <div class="key white" data-note="G4">G<span>Pa</span></div>
+            <div class="key black" data-note="G#4">Y</div>
+            <div class="key white" data-note="A4">H<span>Dha</span></div>
+            <div class="key black" data-note="A#4">U</div>
+            <div class="key white" data-note="B4">J<span>Ni</span></div>
+            <div class="key white" data-note="C5">K<span>Sa</span></div>
+            <div class="key black" data-note="C#5">O</div>
+            <div class="key white" data-note="D5">L<span>Re</span></div>
+        </div>
+
+        <div class="instructions">
+            <h3>How to Play</h3>
+            <ul>
+                <li><strong>Bellows:</strong> Hold <kbd>SPACEBAR</kbd> to pump air (or use <kbd>↑</kbd>/<kbd>↓</kbd> arrows)</li>
+                <li><strong>Notes:</strong> Keys A-L for white keys, W,E,T,Y,U,O for black keys</li>
+                <li>Air slowly leaks out - keep pumping to sustain notes!</li>
+                <li><em>Mobile:</em> Tilt your device to control bellows</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
